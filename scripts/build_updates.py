@@ -174,7 +174,13 @@ updates = [
     }
 ]
 
-with open('/Users/py/.gemini/antigravity/scratch/hyderabad-creative-map/data/updates.json', 'w', encoding='utf-8') as f:
+import os
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+with open(DATA_DIR / "updates.json", "w", encoding="utf-8") as f:
     json.dump({
         "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "update_frequency": "Every 60 minutes",

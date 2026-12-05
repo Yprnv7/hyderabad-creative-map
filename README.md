@@ -1,36 +1,40 @@
-# NAKSHA 🌐
+# Naksha (Hyderabad Creative Map)
 
-> **Hyderabad Multi-Vertical Directory & Living Creative Cartography.**  
-> Curated radar of studios, cafés, bars, resto-bars, design agencies, and culture spaces across the Deccan plateau.
+Interactive cartography and curated directory of design studios, specialty coffee roasteries, art galleries, maker spaces, and cultural venues across Hyderabad.
 
-🔗 **Live Deployment**: [https://yprnv7.github.io/hyderabad-creative-map/](https://yprnv7.github.io/hyderabad-creative-map/)
-
----
-
-## 🧭 Overview & Core Architecture
-
-Naksha is an interactive directory and hybrid mapping application covering the entire creative, design, hospitality, and nightlife ecosystem across Hyderabad.
-
-- **Hybrid Mapping Architecture**: Powered by **CARTO Voyager & Positron** raster/vector tile engine with API key integration + interactive Leaflet canvas.
-- **Google Maps & Places API**: City-wide live search and radar queries powered by Google Places API (New) with 1-click directions.
-- **295+ Mapped & Verified Outposts**: Spanning Jubilee Hills, Banjara Hills, Madhapur, HITEC City, Gachibowli, Financial District, Begumpet, Secunderabad, Sainikpuri, and Old City.
-- **Verified Contacts & Leadership**: Direct phone numbers, founder emails, Instagram profiles, LinkedIn dossiers, and one-click WhatsApp contact cards.
+- **Live Deployment:** [https://yprnv7.github.io/hyderabad-creative-map/](https://yprnv7.github.io/hyderabad-creative-map/)
 
 ---
 
-## 🔒 Private Member Authentication
+## Architecture
 
-The platform features case-insensitive credential authentication:
-- **User 1**: `gowri` • Password: `M@rcus`
-- **User 2**: `abhinav` • Password: `M@@ngini`
-*(Usernames are case-insensitive: `Gowri`, `GOWRI`, `Abhinav`, etc.)*
-
-Credentials and hints are strictly hidden from the public landing view for security. Session is safely preserved in browser local storage.
+- **Frontend:** React 18, TypeScript, Tailwind CSS, Vite 6, and Leaflet interactive canvas.
+- **Fallback Mapping:** Uses Leaflet with OpenStreetMap tiles by default; optionally supports CARTO basemaps and Google Places / Google Maps Embed when configured via `.env`.
+- **Automated Feed Refresh:** Hourly GitHub Actions workflow pulls Google News Hyderabad arts/design RSS updates into `data/updates.json` and deploys `dist/` to GitHub Pages.
 
 ---
 
-## 🚀 Deployment
+## Local Development
 
-Hosted on **GitHub Pages**:
-- **Live URL**: [https://yprnv7.github.io/hyderabad-creative-map/](https://yprnv7.github.io/hyderabad-creative-map/)
-- **License**: MIT © 2026 Naksha
+```bash
+cp .env.example .env
+npm install
+npm run dev
+```
+
+Verify types and production bundle:
+
+```bash
+npm run lint
+npm run build
+```
+
+---
+
+## Environment Variables
+
+See [`.env.example`](.env.example). Never commit `.env` or real API keys to source control. Restrict any browser-side Google Maps / Places API keys strictly by HTTP referrer in Google Cloud Console.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).

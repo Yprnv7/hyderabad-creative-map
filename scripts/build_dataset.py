@@ -144,7 +144,7 @@ places = [
         },
         "dossier": {
             "about": "Founded in 2002, Kalakriti is Central India's premier contemporary art gallery. Beyond showcasing established Indian modernists and emerging sculptors, Kalakriti houses the prestigious Prashant K. Lahoti Collection of antique maps, rare lithographs, and Deccan cartography dating back to the 16th century.",
-            "insider_tip": "Ask to view the archived cartography wing on the upper deck — it features 18th-century hand-colored survey maps of Golconda and Hyderabad.",
+            "insider_tip": "Ask to view the archived cartography wing on the upper deck, which features 18th-century hand-colored survey maps of Golconda and Hyderabad.",
             "amenities": ["Museum-Grade Lighting", "Printmaking Studio", "Art Library", "Artist Talks", "Climate-Controlled Vault"]
         },
         "latest_drop": {
@@ -526,7 +526,7 @@ places = [
         },
         "dossier": {
             "about": "Part cafe, part graphic arts library, Comic Social houses over 3,000 rare graphic novels, indie zines, and manga volumes. It has become the meeting ground for Hyderabad's concept artists, storyboard creators, and animators.",
-            "insider_tip": "Bring your iPad or sketchbook — you get 15% off artisanal brews when drawing in-house on Tuesday sketch nights.",
+            "insider_tip": "Bring your iPad or sketchbook: you get 15% off artisanal brews when drawing in-house on Tuesday sketch nights.",
             "amenities": ["3,000+ Graphic Novel Library", "Wacom & iPad Friendly Tables", "Coffee Bar", "Board Games Nook", "Zine Printing Corner"]
         },
         "latest_drop": {
@@ -1000,7 +1000,12 @@ places = [
     }
 ]
 
-with open('/Users/py/.gemini/antigravity/scratch/hyderabad-creative-map/data/places.json', 'w', encoding='utf-8') as f:
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+with open(DATA_DIR / "places.json", "w", encoding="utf-8") as f:
     json.dump(places, f, indent=2, ensure_ascii=False)
 
 print(f"Generated data/places.json with {len(places)} curated creative places!")
@@ -1390,7 +1395,12 @@ extra_places = [
 
 places.extend(extra_places)
 
-with open('/Users/py/.gemini/antigravity/scratch/hyderabad-creative-map/data/places.json', 'w', encoding='utf-8') as f:
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+with open(DATA_DIR / "places.json", "w", encoding="utf-8") as f:
     json.dump(places, f, indent=2, ensure_ascii=False)
 
 print(f"Dataset successfully compiled with {len(places)} total places across all Hyderabad zones!")
