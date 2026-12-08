@@ -1,9 +1,41 @@
 {
-  "last_updated": "2026-12-08T09:59:35Z",
+  "last_updated": "2026-12-08T21:53:04Z",
   "update_frequency": "Every 60 minutes",
   "status": "LIVE",
   "total_active_drops": 20,
   "updates": [
+    {
+      "id": "up-rss-446321",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-08T21:53:04.415469+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Baoli Art Sangam: How an Art Fest Is Giving Hyderabad’s Forgotten Stepwells a New Purpose",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkxpdGt1STVmckdXY1NpblI3LXNvNVlXTU1JdTBSMGFPelAyUU84OFZUYUpiVVQ4Y2VlS1VwMkxnMzMtS0VQa0puS2FTNnVNekp5RjNRMzI0ejFkNEpIaHhlZnc0QUJmS05IOUdGb2RoWTBhMnh2SWEyaVFvb2Y2OXZzUHRHUlY2MWVURzhtVG1PWE54bDZVTHZ0VFNPTzB40gGmAUFVX3lxTE9xdGl1MTBqSmp5T0tUeGhSTk5HaHplQUFMWkF5T2pGamlRR3cxRndsMk9CRUpmQko2OEJSaEgtYl90QlNTNGpyLXN0LXVRemxfWmFaa0FkdjFUNVlaN1NKUDF6TlNhUXFxR2U3aEVZNVdhanZ4RWJFUkxVRThMWmJDWk9pRURqamdZVlF1bllzc1JnMDFHRmEwVzFsNmpHc3RpMVR1Z0E?oc=5",
+      "verified": true
+    },
+    {
+      "id": "up-rss-302466",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-08T21:53:04.415429+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Kalakriti Art Gallery’s Hyderabad exhibition brings history, mythology and nature together through art",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWhjaWdGMHNGQTZwdm85OEx3bzRIbE1hMXJ0U1lNWk9fdW9HbTdZdXBFeDRrampib0RiVTAwU1poaHk5QzZ3Qm5IajhMT2dyVjBqMkVqU3ROeHZyZ2pCVkIybmQ4dVcxaVlZVHo5U2trQ3ZPUjF2VVkwY1JSU3hzbTVMMGRrS3dNSnFyQVBlclJVY3NfQWd6T3hxVl8ydHYtVDdPR3gtVDdJR19UdEs3RmZPM29lNnVzRUhjbGk0TEpHcW02NGlIb3Y1U1hqQ1hH0gHeAUFVX3lxTFBNYnhRYndDUHdXekpDdGRQQ3owazl6eXNKMlVlNHBTR2czZ191aVpuMjROUHYxZ0JJdER5dU45aHBpVFFDcjdLRkp6RmY0QUxxZ1pPNF9NbTViQ2prdFVjNUtvanlWRzhiLTZtZnRYRXVMLWdYaWZMc24tZGJyekZ3LWdqcllVNTFyVWVvbGkxbUhxd2FialRLa2xvb2J6WF9RUXBidkR2eTJvTkQ3UFJjbzQtczBIUHFMSGRMbmRUb2VVSkN0WVNrclA1S3pTR3l4U3AzWGpmX2l2RWVQZw?oc=5",
+      "verified": true
+    },
     {
       "id": "up-rss-551743",
       "timestamp": "Recent",
@@ -292,40 +324,6 @@
       "body": "Live cultural coverage from Hyderabad arts desk. Read coverage and view details.",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUG9LaXU2RGVGbEl0SWxOVE9LM3R4dnlUaWhrZzZoYkk0Nk5fQVpsRjJLYkFSMjk3SjBOYkFpWnBqTnJ3NnBOMlRfRTdwOU16N2RpVEtiR2ppbDVYNEszc096QWwwbUVJSDhqWlZSNnU3YW9DNjlJRkp2VVdObk9GczgtX05qeDlNSkp4ekdlNmhjeVVUaGVEUlRrTm9wNWxGbTVNb1pFenk4R3JMeHNZ0gG8AUFVX3lxTE9qekFPd2luSlVuZFYxWWlXOGo4amluTndmamFsNXhCY2hXaWhoRG8xOXNZenR2QUxwWDNteWVtS19ZNmppOWlfUmlzOEdzT0tUVmZ0RGZIeTBadDR0OXJiNUZJaklhU2hDbHE2RHZXR3hiNWdrUVJlTTF2a2tSX2tNa0wtVm1iMXBrNHFVVGVGcWl3ZFJPSHZRbHBNY1l2ek5XRFMzOXBObFlYc2w0RFlWX1JfaXhEbFp2d2hQ?oc=5",
       "rsvp_contact": "+91 40 2311 3369",
-      "verified": true
-    },
-    {
-      "id": "up-rss-974391",
-      "timestamp": "30m ago",
-      "iso_time": "2026-12-05T01:35:16.097024+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "State Gallery of Art (Chitramayee)",
-      "neighborhood": "Madhapur & Hitec City",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Baoli Art Sangam: How an Art Fest Is Giving Hyderabad’s Forgotten Stepwells a New Purpose",
-      "body": "Live cultural coverage from Hyderabad arts desk. Read coverage and view details.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkxpdGt1STVmckdXY1NpblI3LXNvNVlXTU1JdTBSMGFPelAyUU84OFZUYUpiVVQ4Y2VlS1VwMkxnMzMtS0VQa0puS2FTNnVNekp5RjNRMzI0ejFkNEpIaHhlZnc0QUJmS05IOUdGb2RoWTBhMnh2SWEyaVFvb2Y2OXZzUHRHUlY2MWVURzhtVG1PWE54bDZVTHZ0VFNPTzB40gGmAUFVX3lxTE9xdGl1MTBqSmp5T0tUeGhSTk5HaHplQUFMWkF5T2pGamlRR3cxRndsMk9CRUpmQko2OEJSaEgtYl90QlNTNGpyLXN0LXVRemxfWmFaa0FkdjFUNVlaN1NKUDF6TlNhUXFxR2U3aEVZNVdhanZ4RWJFUkxVRThMWmJDWk9pRURqamdZVlF1bllzc1JnMDFHRmEwVzFsNmpHc3RpMVR1Z0E?oc=5",
-      "rsvp_contact": "+91 40 2311 3369",
-      "verified": true
-    },
-    {
-      "id": "up-live-1796409933",
-      "timestamp": "Just now",
-      "iso_time": "2026-12-04T18:45:33.804483+00:00",
-      "venue_id": "toffee-coffee-roasters-banjara",
-      "venue_name": "Toffee Coffee Roasters",
-      "neighborhood": "Banjara Hills",
-      "category": "cafe",
-      "source": "Instagram Drop",
-      "author": "@toffeecoffeeroasters",
-      "badge": "SECRET MENU",
-      "headline": "Toffee Coffee Roasters: Flash Micro-Batch Tasting Today",
-      "body": "The baristas at Banjara Hills just announced a surprise single-estate pour-over flight available exclusively for the next 3 hours.",
-      "link": "https://toffeecoffeeroasters.com",
-      "rsvp_contact": "+91 97111 44552",
       "verified": true
     }
   ]
