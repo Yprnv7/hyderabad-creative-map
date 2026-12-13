@@ -1,9 +1,41 @@
 {
-  "last_updated": "2026-12-13T05:04:46Z",
+  "last_updated": "2026-12-13T20:58:25Z",
   "update_frequency": "Every 60 minutes",
   "status": "LIVE",
   "total_active_drops": 20,
   "updates": [
+    {
+      "id": "up-rss-554799",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-13T20:58:25.796778+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Salar Jung Museum marks 75 years with special exhibition",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGV3bEEzNVBIaUp4aF9tLTZkOEpwSTFJS1BwT2N5WWp0UHFKVDhScnh1SDhqUWZfZUt4WThfZVpjbTZZSk4zenJDU3dTYURGMGplb1lkOS1TZmVLVmJUOGZwcmhwbHNScUhpZTEzMm8wTWNoREdpLUViQnNTV1dIYS1hZ296LVJjNXo5SkZxVkxqRUU?oc=5",
+      "verified": true
+    },
+    {
+      "id": "up-rss-978035",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-13T20:58:25.796746+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Highlights of Day 2 of the AD Design Show 2026 in Hyderabad",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVh1S3lwNnhic2V6bm44UGtTSUhteGkxTTByZENITjYycEhWY3dYZi1ER1dIUnBYZ0tLUGRrWXp3Zk03a1VaYnl4c2RUR3QyVjA3S1NnRmFsMmRjVGthN1RYMm9lT2w1VFpQNHJ4NDNmUDZpN2s4WHo2dmZUS3JhYjBzVlZJZDRPd1dTRlRqM1dYRFdHOE5FS19QVWY2RlJ2RllV?oc=5",
+      "verified": true
+    },
     {
       "id": "up-rss-438114",
       "timestamp": "Recent",
@@ -290,38 +322,6 @@
       "headline": "Baoli Art Sangam: How an Art Fest Is Giving Hyderabad’s Forgotten Stepwells a New Purpose",
       "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkxpdGt1STVmckdXY1NpblI3LXNvNVlXTU1JdTBSMGFPelAyUU84OFZUYUpiVVQ4Y2VlS1VwMkxnMzMtS0VQa0puS2FTNnVNekp5RjNRMzI0ejFkNEpIaHhlZnc0QUJmS05IOUdGb2RoWTBhMnh2SWEyaVFvb2Y2OXZzUHRHUlY2MWVURzhtVG1PWE54bDZVTHZ0VFNPTzB40gGmAUFVX3lxTE9xdGl1MTBqSmp5T0tUeGhSTk5HaHplQUFMWkF5T2pGamlRR3cxRndsMk9CRUpmQko2OEJSaEgtYl90QlNTNGpyLXN0LXVRemxfWmFaa0FkdjFUNVlaN1NKUDF6TlNhUXFxR2U3aEVZNVdhanZ4RWJFUkxVRThMWmJDWk9pRURqamdZVlF1bllzc1JnMDFHRmEwVzFsNmpHc3RpMVR1Z0E?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-802657",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-07T23:37:57.074537+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "HiLife Jewels Luxury Exhibition to Be Held in Hyderabad from December 11–13",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV05zTjcxX0NVM1dmQWcyWjJFQmpOdHBtbHMzVG5rSElIUl9kOC11V01GcEg2SzgxaUU0MFJjVGhSWjJ0NTgxeDhOUG5sWnIxdFlvVjBFSkdtZ2Y5WE1ud0tZNlJLT2ZDdmRwV3dQUFVQQkR0SXhWSGVQQXVmdXZkQ29aWTNQQkFZZG1FLXNsSlA0MlFQRUVqeldyQ3lBel9ObHd1OUJQVFY5RjkwV1VuMGVGc1J3WGFrT3J5bzZLVXoxQmk5OHMtUmQ0VFZwUGR2VVZmS0Z30gHbAUFVX3lxTE5UbHZPVWhJYVV4dXlDdDV2Z1lWYURXVFY1clM1d2Vsa3dfNE9jZEVKVEpMOHhWT3l5Rjh4UXBOWDNyWENlUWM0MXVCN2ZhZllqTTA4LTlDbldmQjRpNGxGS1p5LW9DcF90M3FyeEtZMENrYV85bGMxMk1HdFNfeXJ3SV9JZjg5emZpU2FjanBOaS01aElGVVFQdmNWUkQxVXc0cjNOTVgyMTFfYUtwODI0Z01CV1Nuc1d3RXByb1dXMkszdmc0ak50TWZDeTdZaEpleW9tQTRVeTRYdw?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-593783",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-07T23:37:57.074500+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Invest Telangana Global Summit to begin in Hyderabad tomorrow",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHIxbUtfLVZrcjc4Rm9KTERYQXladnh2RU0tbEpxYjFyUDJDVm1ZY2NyTTVjT0NxLUR6eVNpaGl4QU1xU1gycFZEU1Z0VFJJd1ZFS25FUm1rUnpaUGVjX2Jzak80Wk1IX2dpRXF5OWNUUnBVR3lySmk2QXpJN1pTT01OcHg4aUl1aGxIX1lCOGY?oc=5",
       "verified": true
     }
   ]
