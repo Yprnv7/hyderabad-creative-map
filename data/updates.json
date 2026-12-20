@@ -1,9 +1,41 @@
 {
-  "last_updated": "2026-12-20T14:06:19Z",
+  "last_updated": "2026-12-20T19:05:11Z",
   "update_frequency": "Every 60 minutes",
   "status": "LIVE",
   "total_active_drops": 20,
   "updates": [
+    {
+      "id": "up-rss-515085",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-20T19:05:11.729129+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Hyderabad gets a grand new museum space, new art destination",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODVZZk5sNTJjbG96M1RoVkdBbS14UGZqajZWaUt3amxnaGxEQTY3MWxWbHVjM0RtSU5UdnhyVkpuWW5tR2tUaDhfWEhZUjhHeWVIdTVtazREb3F1bUxkUF9aVlRMcjZhWFJlZzRCY0pDMVAwX2R5dFVaRFFNMFlKd0lMaEg0YzZpLVHSAY8BQVVfeXFMT1FWNmhNY0NFUjMySDhFc2ZUYWktbE5jQkVFMVd3ejhJaHVTeGZhTktyM3R0MEZRY0FMZkVwd0hTS19KdkNESlUzdl9ONGlXNVlfemxYMnQwQ1ZBLUVuWlNwcmY5eVN6empJU1BfRlp1cHlJa0hLNzB2MmRldERJeDNPVG9CemFDemNGbHdqYUk?oc=5",
+      "verified": true
+    },
+    {
+      "id": "up-rss-613619",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-20T19:05:11.729102+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Baoli Art Sangam: Hyderabad’s stepwells are the city’s newest cultural spaces",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zYWR6U2paY0pYbHVSeGxiTk40bFI5RXRwUDltVDU1eU53aHc5WV8wVkt3M3FVQ0tUR1p1eVBncVJPSW5GdGxyVnpaOUZwOUQ0WF9oUzI1R01Zd2Fwc2FkSGE0MzQtYl9kMVhNdFNCS1JvZHdKUmtzSXpqTQ?oc=5",
+      "verified": true
+    },
     {
       "id": "up-rss-637300",
       "timestamp": "Recent",
@@ -290,38 +322,6 @@
       "headline": "OPREA JEWELERS VISIT THE STORE | JUBILEE HILLS, HYDERABAD, 7774966666",
       "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUNOYWVVX0NUWDM2cThrTU9DWkVsa0FDd3NvRzlJeURnTEJ5VXN2NmZ2bE1Kb3BBbkZZdkRlUE9WWG9EQUsxczNYREF2cVhpRGhKVk4xWHMwVUZ4UkJHcW5fYk0tbkpLNUx1VVp0Y3NPVW5DWkk3OGZXeHNvcTlqdjZZLTZ3aHdQY3FCR2NNZGRHM2V5R2JHLTBpMG1rYXhvaldsTER0VlBlWllnUVF1R1Y1MWpmSHpNbzBKV2tNdG9ZSi1pS002QmNrYzk?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-651806",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-18T19:31:24.152439+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Hyderabad gets a grand new museum space, new art destination",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODVZZk5sNTJjbG96M1RoVkdBbS14UGZqajZWaUt3amxnaGxEQTY3MWxWbHVjM0RtSU5UdnhyVkpuWW5tR2tUaDhfWEhZUjhHeWVIdTVtazREb3F1bUxkUF9aVlRMcjZhWFJlZzRCY0pDMVAwX2R5dFVaRFFNMFlKd0lMaEg0YzZpLVHSAY8BQVVfeXFMT1FWNmhNY0NFUjMySDhFc2ZUYWktbE5jQkVFMVd3ejhJaHVTeGZhTktyM3R0MEZRY0FMZkVwd0hTS19KdkNESlUzdl9ONGlXNVlfemxYMnQwQ1ZBLUVuWlNwcmY5eVN6empJU1BfRlp1cHlJa0hLNzB2MmRldERJeDNPVG9CemFDemNGbHdqYUk?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-182391",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-18T19:31:24.152405+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "OPREA JEWELERS \nVISIT THE STORE\nJUBILEE HILLS, HYDERABAD\n77749 66666",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmFsWTN3RXFvejV2a0JybUR3SUdQeFc3c2FQdmVGVlhOTFBjemJuQ2VGd3Jqd0ZqejUxbWVMbFc3YUV0bmFfNlhjTkxOdkd2V19xbjVVQVF4R2dXOHlQaEJrTmNoWVRVaW96aHpRbEdzdXRlVkE0NzZic2FwcExjZWhZTzJmSk5MaUduWjJoaG54QXBUUEEyOHF5Vi1CUmFuUnRiMnFTeHRtUkpMLUJGbVcxUHc3a3FnNFd5ZEdwVDZNNEVSNmtZVlpyQlRUZw?oc=5",
       "verified": true
     }
   ]
