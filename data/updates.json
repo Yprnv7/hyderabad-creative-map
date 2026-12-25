@@ -1,9 +1,41 @@
 {
-  "last_updated": "2026-12-25T12:01:43Z",
+  "last_updated": "2026-12-25T19:13:01Z",
   "update_frequency": "Every 60 minutes",
   "status": "LIVE",
   "total_active_drops": 20,
   "updates": [
+    {
+      "id": "up-rss-91694",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-25T19:13:01.631379+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Highlights of Day 1 of the AD Design Show 2026 in Hyderabad",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOE1lMEZBb3RvY3AzX1ZkTlNlbFJQVm5iVXM3RVdwWDBEN3dlSXJmZVFZSnRvdTF2SVZMeGp3aDVQQmRuWEZtbkVwQ0lHc0dDNGlIUXduNFZCbTlJYTB6dzlEbGsxSXBCWG52djFOYjZtSFBuSmNDczBDS2psY050MF93NUxLT3YyV3YyVzB0MllGMFM5Y1hocTVONHN3VldyZV80?oc=5",
+      "verified": true
+    },
+    {
+      "id": "up-rss-695376",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-25T19:13:01.631341+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Sumanto Chowdhury’s Hyderabad art show celebrates architecture",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWS1lV3RzckM1aDI4dFJ6WGFCWDJBTlF6Z1pPRUtHV284a2JJSXNjN2hDRElBTWlRZ2tZU2tURFNVM1Q5SUxPTzFvWnItNlREQVhCR1lDNnBZclo3UmZOdHhEbnk3X2Z6eGhrT3Vkc2k1Rl9sY1BfOXZVNzF0V2xWTDY0MEsxODVGaUhZUEJLd1FfOFl2QW1XejhoYnlSRi1pdThXa2ctRFlLcTd2U3J6TEphTk5xRUJkWE1OWHNib0Y0Z9IByAFBVV95cUxPalE2QjNMcWladUZnUmNVRzQxOUhsaUU1Q0tCRGVpODFlZjJteG5mVTZkdmptOUpRbkRGNWJtRjR0dkFyeWh5WFRVU2RXTEV0b1RKWmF0ZmRLVDJtdWtlQ0RMblRzbjk5NE9wYkJFVHZ6M0w1eUkxN2cyYzdCendrQXhDY0dfZGEyVjJXem9sMnA5cnVnMmtiSVZ0MVZ0aEtnaXh6UnFiUWU1cGl0WEM5ajFVbkJDZHBESEdxVm5xczBBOXFXRVFyVg?oc=5",
+      "verified": true
+    },
     {
       "id": "up-rss-145783",
       "timestamp": "Recent",
@@ -290,38 +322,6 @@
       "headline": "Exhibition grounds gear up for Numaish 2027 in Hyderabad",
       "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObmlLdWhWdm9PbXlvSE51SlFXY0g3MU9lZTB3ZTN4YnM1TFpHaHhLdkpfdUtSUnUxVUJxQWlSUFJYNVVDQzI2cnllN3lKOHFWYkttVEFQSWdnN04tOVNTN244SmwtQWw1LW9fX29VRG8wSVZ0U1hyMG9KRDVBdXhhOWRHdHhQa0hobjYzaUJFcUlsUdIBlwFBVV95cUxNeThKSkpLMzJodTJadWI2VzJNaE9WalZmRmZMdG1NU3YwWkxIQjkweVNtZ1E5S3FoV3JLLV83ZTIyNUJoc2lSbDQyRDNtZmg5YTdwN19aMnlkSVoxTVdTaGRZb2szMFY3SkxLOWtTamV2SzI3LVdsOU5XN25oclB0VFRKUHZzOGJPYXZuZW02ckZCTDhHdkxZ?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-256763",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-23T04:57:34.643405+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Hyderabad gets a grand new museum space, new art destination",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODVZZk5sNTJjbG96M1RoVkdBbS14UGZqajZWaUt3amxnaGxEQTY3MWxWbHVjM0RtSU5UdnhyVkpuWW5tR2tUaDhfWEhZUjhHeWVIdTVtazREb3F1bUxkUF9aVlRMcjZhWFJlZzRCY0pDMVAwX2R5dFVaRFFNMFlKd0lMaEg0YzZpLVHSAY8BQVVfeXFMT1FWNmhNY0NFUjMySDhFc2ZUYWktbE5jQkVFMVd3ejhJaHVTeGZhTktyM3R0MEZRY0FMZkVwd0hTS19KdkNESlUzdl9ONGlXNVlfemxYMnQwQ1ZBLUVuWlNwcmY5eVN6empJU1BfRlp1cHlJa0hLNzB2MmRldERJeDNPVG9CemFDemNGbHdqYUk?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-912820",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-23T04:57:34.643372+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Engagements in Hyderabad on Wednesday, December 23, 2026",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0Z0TlAxYlBjSGpvT1JEdS1RMTk0SFhVc3ctWmJTV0ZGdEhKTUJadE82cmJOZmlxZEdaZWROTmVpVzJCTG4wM1VRRVNCR1ltZmNLckd1bWppNG8yN1ZPeXlHVDZfNDk4WnI0T3F1dkI1SlYzZWRUcWgtck8tUHZaX21FUnNZVnRTb2JnVlozZkFiQ3o1Sm9oeEtQN2tvUTFFOG90cUZ1alNuVTI5OU8wZjlnVTNBSjVXX1JEYtIBwgFBVV95cUxPTllqR1JfY1pTMWF5NnNvT2NqcUo5WkdlaEVtMnRWVW1LcU1EQlViMkhZWTJnWFFpazJETU51QVM2RE12ZFlBeDZ0WEtRUGlLcWR3Z3Z4VkNmeDNSMzJQWTRBalh6Q3I5aUEyZlgwVUVfeWxJWkgxREpibHMtWWhxTHFBdXRib3BJMkdodmc3M09YYjZnZ3Z2MXRKUkN5d0E4MkNrcGpNVDRGdjFhTXdKdGFlVEtTQldNek8wTEJkcUE1QQ?oc=5",
       "verified": true
     }
   ]
