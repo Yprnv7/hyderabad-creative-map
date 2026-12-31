@@ -1,9 +1,41 @@
 {
-  "last_updated": "2026-12-30T21:49:48Z",
+  "last_updated": "2026-12-31T02:12:13Z",
   "update_frequency": "Every 60 minutes",
   "status": "LIVE",
   "total_active_drops": 20,
   "updates": [
+    {
+      "id": "up-rss-223821",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-31T02:12:13.246923+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Hyderabad | Traffic curbs around Nampally Exhibition Grounds from January 1-February 15, 4 p.m. to midnight",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdDRiM0xDeHV6ZUZGVVpWVVVqbWJMQ21yREpPUS01TzEzYjlVTWREenNGQldja3h5V2pQRkswcF8xNy1BQmp2bkt0NDU2aDZlbV9obWd0c0NRQmdMOExfTXplaFJzcENDZmV6MTNscXluMnEzRTVCODV6TVB5MmFmajB5cS1XZ3BwQ3JveHNDSHNyOXZBeUF3S3AzeGx5c0ZWMktWRi1icUZKNlZKNHhva1lRTjJ5bFVFb2tiNmM1WGxteHVOOWliaGFSUDEzaGZvYXFScG9CTWw2M2M3ZXRJclJaYmtEMlVrNFctQ1hFYlFiUi14ZklnY3dEVXlkd9IBhAJBVV95cUxOX0FSTFZSaWRhekZDUmRPMkhJLW54R0NfWWhJdUROYVM5VDkwRUJycldsV2VGbnhPUXNwcWZ2VmtmLU80a1VvR1FneXZfaUMtU0dhWnRhN1poSXYtcmRLUnc3a0ctQjZLZmZ1SGJQUWhVTFFwajJHc21rczJIa3lyR2NVSVpESFpRU0JjWHAyOHhZTGV2TVZyeEh0NjZuTEdEcjIxTVFTS0F0NW9tRUs0XzNSTEhCLTNOaGlxZjdjbjBMOE83VnBhSHhDQ1BxTzRKTmlyX1hySmw2ZWYweHUweDhzQ3Y1RmtHQlk5UzNwcERUWlFLQ3UzYmdBOWNrWjVxUEZVMw?oc=5",
+      "verified": true
+    },
+    {
+      "id": "up-rss-227513",
+      "timestamp": "Recent",
+      "iso_time": "2026-12-31T02:12:13.246885+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Discover these brands at the AD Design Show 2026 in Hyderabad",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlNEQkdGVVZNMDNVOVBkWS1hcVloelJHcGtNWjJYSVZJdGRaUTBTWUZEQVhKeVIwdVlHYjlfUkF5OXlDcVI3TGNGT2diUGxuTkRERkIwNVpLQk5uYWZsTEFsY3p5VUNSUHA1dlZhd1ZVOFpVNWMycllVWmpfTnE1aFA1M3Y1d2FKQnhESWthN2tfR2d3b0R3eTNKdkdlUjBPZktvSFI2M2JvUlVTQ2JOb3NpMA?oc=5",
+      "verified": true
+    },
     {
       "id": "up-rss-840814",
       "timestamp": "Recent",
@@ -290,38 +322,6 @@
       "headline": "Opera Jeweller Newyork Design Indian Style | Jubileehills | Hyderabad  7774966666",
       "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQy10dzZPQWJPQmVMNVVDdHk5cl94MURDUWFXazl3bjJpWm5ucWE1c3BLNVVvSGNPQXIwRm5jOTA3Z3QxdnhKUjktY29ISk5qekdWamJNZGtHMFRJVTVWbk8xc2ZVZGFHQU5HRjFiSU02anh3OU1FYlQyQUFNUi16ejdFVW9TX1cySVZpNG9FTkJqWU1HMk5KWDByY1hfNXZ0TVZ4NWo4UUFpcmd6RlB3eTEweWRIcEpRdF9TZV9hM1NZZUxjSjRMZGxVbUhIdjNKcV9EakxTU0FaUTg?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-745826",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-27T20:24:30.610890+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "OPREA JEWELERS VISIT THE STORE | JUBILEE HILLS, HYDERABAD, 7774966666",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2twdG5GYVRfbFJYTkQ1ZnR2TFZzcnVfNHBxTHQ2WWNIcnBiZ2hzLVNvSjNuTmFobnUyNkd4RzllVGgtV2hNV1YxTElBYnN0NlV6U0NQVUt5MW9PZlYyTmxlS0xiQ0JwdE1qTFRzUG15ZWx2Q3NPRUxYVFZEbWM4WFlKb3p3RjFPaFBSY2N3ZE9QbWxmZ0FpTDF3UXRQXzNMdGVGdGgzSl94bm1mT2RQVm8xbHBfRlcyMzJwMkxDTnZmbkhYWjhoQThpNXY?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-174686",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-27T20:24:30.610848+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Sumanto Chowdhury’s Hyderabad art show celebrates architecture",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWS1lV3RzckM1aDI4dFJ6WGFCWDJBTlF6Z1pPRUtHV284a2JJSXNjN2hDRElBTWlRZ2tZU2tURFNVM1Q5SUxPTzFvWnItNlREQVhCR1lDNnBZclo3UmZOdHhEbnk3X2Z6eGhrT3Vkc2k1Rl9sY1BfOXZVNzF0V2xWTDY0MEsxODVGaUhZUEJLd1FfOFl2QW1XejhoYnlSRi1pdThXa2ctRFlLcTd2U3J6TEphTk5xRUJkWE1OWHNib0Y0Z9IByAFBVV95cUxPalE2QjNMcWladUZnUmNVRzQxOUhsaUU1Q0tCRGVpODFlZjJteG5mVTZkdmptOUpRbkRGNWJtRjR0dkFyeWh5WFRVU2RXTEV0b1RKWmF0ZmRLVDJtdWtlQ0RMblRzbjk5NE9wYkJFVHZ6M0w1eUkxN2cyYzdCendrQXhDY0dfZGEyVjJXem9sMnA5cnVnMmtiSVZ0MVZ0aEtnaXh6UnFiUWU1cGl0WEM5ajFVbkJDZHBESEdxVm5xczBBOXFXRVFyVg?oc=5",
       "verified": true
     }
   ]
