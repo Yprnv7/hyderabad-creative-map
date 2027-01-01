@@ -1,9 +1,41 @@
 {
-  "last_updated": "2027-01-01T00:00:05Z",
+  "last_updated": "2027-01-01T06:33:19Z",
   "update_frequency": "Every 60 minutes",
   "status": "LIVE",
   "total_active_drops": 20,
   "updates": [
+    {
+      "id": "up-rss-796380",
+      "timestamp": "Recent",
+      "iso_time": "2027-01-01T06:33:19.355607+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Cafe Niloufer opens 11th outlet in Hyderabad at Kompally",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnlna2IyN1hwQXQzM2d4b29OMlo4Z3VkMko0ZXRiUXo3YXhGbHU2Y0JKNERaM1pPWG1ibF9QdU52WWh5UjdxZjJHakJLbGVEREUySVg0WkYza1BSLUM1WFNOd3RWNDdRQVR4dFQ5b3N5aXJDSnp6Q1NMQ1lBbk1vOWJQckp0aVJhaG5z?oc=5",
+      "verified": true
+    },
+    {
+      "id": "up-rss-841542",
+      "timestamp": "Recent",
+      "iso_time": "2027-01-01T06:33:19.355571+00:00",
+      "venue_id": "state-gallery-of-art-madhapur",
+      "venue_name": "Hyderabad Cultural Desk",
+      "neighborhood": "Hyderabad",
+      "category": "art_culture",
+      "source": "Google News Hyderabad Wire",
+      "author": "Deccan Cultural Dispatch",
+      "badge": "NEWS TICKER",
+      "headline": "Discover these brands at the AD Design Show 2026 in Hyderabad",
+      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlNEQkdGVVZNMDNVOVBkWS1hcVloelJHcGtNWjJYSVZJdGRaUTBTWUZEQVhKeVIwdVlHYjlfUkF5OXlDcVI3TGNGT2diUGxuTkRERkIwNVpLQk5uYWZsTEFsY3p5VUNSUHA1dlZhd1ZVOFpVNWMycllVWmpfTnE1aFA1M3Y1d2FKQnhESWthN2tfR2d3b0R3eTNKdkdlUjBPZktvSFI2M2JvUlVTQ2JOb3NpMA?oc=5",
+      "verified": true
+    },
     {
       "id": "up-rss-725559",
       "timestamp": "Recent",
@@ -290,38 +322,6 @@
       "headline": "What Hyderabad ate and drank at the AD Design Show 2026",
       "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVBrOW40Y2lGMzNCWXRfTWJIZXVSOEl5YTRmRmN1dE5wUnpqbzV1T1M0V2NkdlJXTGZOY3Z2R2E5TnpCSl9OdmJxTUlBRW5LNGJ5YjBBaFFaRFB0a2lMOU5mODRRNXd0elZ4YW05WnFYM09obFp3R29VNDEtWWtlV3VZRFg1WGdZcFZSTk51RGFrMzNxVlpFMmdRSzNsdw?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-80384",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-29T10:29:33.011660+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Hyderabad’s Numaish 2027 to begin on January 1, run for 46 days",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlI0anczWWdQN3dqdjl1MkR6SGJWMnFCTXg1MkotV3hTZFhDaS1NcmV2MDFQZHJsSWk1WVdVVm50MUdnNUFtbXQyaloxemw3SHFJRGcyOEVtdlZuZlJvM3hZdks0bXNsS2NNWXNjNnFxNmZqUDJEUXhWRkUtSlU5MVJZTGxZQWhoWERneXB1dmpiRWpzQ2dSNFlDcjlfZHJFaHJiSlZYUkpFMVJ5N3JQeFd0MnFJckpl0gG_AUFVX3lxTE9wT3M4elhTRC04YnM4OFBudG5uVGwwZDUyZGptMlkwdURrRjh1QlM1Zy1IUzZvZkxxMDhLUzZuTFJuN3hKRnNDMTJyTHdjNlg1UnRabHpCaEVyWnk3WXJaYVlYQ1BsUmpZZVZFc3owbmo3cV9haDFIa3RXSUhXa0hta3NoNkJVTExJODNobWNJckZvU0x5Rm9OaEdOR0I5VjAwWHRIb1Z5ajd4ZkxYYkxKd05HLThtRWFLa1RaWGtj?oc=5",
-      "verified": true
-    },
-    {
-      "id": "up-rss-544846",
-      "timestamp": "Recent",
-      "iso_time": "2026-12-29T10:29:33.011621+00:00",
-      "venue_id": "state-gallery-of-art-madhapur",
-      "venue_name": "Hyderabad Cultural Desk",
-      "neighborhood": "Hyderabad",
-      "category": "art_culture",
-      "source": "Google News Hyderabad Wire",
-      "author": "Deccan Cultural Dispatch",
-      "badge": "NEWS TICKER",
-      "headline": "Opera Jeweller Newyork Design Indian Style | Jubileehills | Hyderabad  7774966666",
-      "body": "Live cultural coverage from the Hyderabad arts and design RSS feed.",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQy10dzZPQWJPQmVMNVVDdHk5cl94MURDUWFXazl3bjJpWm5ucWE1c3BLNVVvSGNPQXIwRm5jOTA3Z3QxdnhKUjktY29ISk5qekdWamJNZGtHMFRJVTVWbk8xc2ZVZGFHQU5HRjFiSU02anh3OU1FYlQyQUFNUi16ejdFVW9TX1cySVZpNG9FTkJqWU1HMk5KWDByY1hfNXZ0TVZ4NWo4UUFpcmd6RlB3eTEweWRIcEpRdF9TZV9hM1NZZUxjSjRMZGxVbUhIdjNKcV9EakxTU0FaUTg?oc=5",
       "verified": true
     }
   ]
